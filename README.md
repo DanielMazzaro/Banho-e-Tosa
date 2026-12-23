@@ -1,0 +1,2 @@
+# Banho e Tosa
+**Fora de Hora** é um sistema web de gerenciamento desenvolvido para estabelecimentos de banho e tosa, com o objetivo de facilitar a organização dos atendimentos e o gerenciamento das atividades diárias.  O sistema reúne funcionalidades como agendamento de serviços, gerenciamento de pacotes, histórico de atendimentos e controle financeiro, proporcionando mais praticidade e organização na rotina do estabelecimento.  **Tecnologias utilizadas:** HTML, CSS, JavaScript, Node.js e MySQL.
